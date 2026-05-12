@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.wrangler/
+.playwright-mcp/
+*.log
+cookies.txt
+maternal-monitor-dashboard.png

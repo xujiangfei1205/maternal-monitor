@@ -1,0 +1,39 @@
+{
+  "name": "maternal-monitor",
+  "version": "1.0.0",
+  "description": "Pregnancy expense and glucose monitor for Cloudflare Pages + D1.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "cf:dev": "wrangler pages dev dist --d1 DB=maternal_monitor",
+    "db:init": "wrangler d1 execute maternal_monitor --local --file=./schema.sql"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xujiangfei1205/maternal-monitor.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/xujiangfei1205/maternal-monitor/issues"
+  },
+  "homepage": "https://github.com/xujiangfei1205/maternal-monitor#readme",
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "lucide-react": "^1.14.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "recharts": "^3.8.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.12"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "wrangler": "^4.90.0"
+  }
+}

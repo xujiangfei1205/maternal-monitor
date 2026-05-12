@@ -1,0 +1,8 @@
+name = "maternal-monitor"
+compatibility_date = "2026-05-12"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "maternal_monitor"
+database_id = "d5d78117-5196-4ed0-b509-a80092dd2f7f"
